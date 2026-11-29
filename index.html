@@ -113,5 +113,236 @@ menuBtn.addEventListener('click',()=>{const open=navMenu.classList.toggle('open'
 navMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navMenu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+ 
+<!-- FAQ SECTION: KHALIL TUITION ACADEMY -->
+<section id="faq" class="kta-faq">
+  <div class="kta-faq-container">
+
+    <div class="kta-faq-heading">
+      <span class="kta-faq-label">HELP & SUPPORT</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>Have questions about our courses, learning process, or enrollment? Find your answers below.</p>
+    </div>
+
+    <div class="kta-faq-list">
+
+      <details class="kta-faq-item">
+        <summary>What courses do you offer?</summary>
+        <div class="kta-faq-answer">
+          We offer academic tuition, English language and grammar,
+          Mathematics, typing procedures, Microsoft Excel, Excel automation,
+          computer skills, Artificial Intelligence (AI), programming, calligraphy
+          and graphics designing.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>Are your courses suitable for beginners?</summary>
+        <div class="kta-faq-answer">
+          Yes. Our courses are designed to accommodate beginners.
+          We explain concepts step by step and focus on practical
+          learning to help students build confidence and skills.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>Do you offer online classes?</summary>
+        <div class="kta-faq-answer">
+          Yes. For further information, please contact Khalil Tuition Academy to inquire about
+          available class formats, online learning options, and
+          current class schedules.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>How can I enroll in a course?</summary>
+        <div class="kta-faq-answer">
+          You can find it on this website,moreover,you can contact us directly through WhatsApp or our
+          contact information available on this website.
+          We will guide you regarding course selection and enrollment.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>Do I need prior computer knowledge to learn Excel or AI?</summary>
+        <div class="kta-faq-answer">
+          No. You can start from the basics. Our learning approach
+          helps you understand fundamental concepts before moving
+          towards advanced skills and practical applications.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>Do you teach practical skills or just theory?</summary>
+        <div class="kta-faq-answer">
+          We emphasize practical learning, exercises, real-world
+          examples, and hands-on activities wherever applicable
+          so students can apply what they learn.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>Which subjects are available for academic tuition?</summary>
+        <div class="kta-faq-answer">
+          Subjects mentioned on the website are available for academic tuition. Please contact us to discuss more about available academic subjects,
+          educational levels, and tuition arrangements.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>How can I get information about course fees?</summary>
+        <div class="kta-faq-answer">
+          Course fees may vary depending on the course and learning
+          arrangements. Contact us directly on whatsapp for the latest fee
+          information.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>Can I learn AI and programming without being an expert?</summary>
+        <div class="kta-faq-answer">
+          Absolutely. You can begin with basic concepts and gradually
+          learn programming, AI tools, automation, and other digital
+          skills according to your learning pace.
+        </div>
+      </details>
+
+      <details class="kta-faq-item">
+        <summary>How can I contact Khalil Tuition Academy?</summary>
+        <div class="kta-faq-answer">
+          You can reach us through the contact details and WhatsApp
+          option provided on our website.
+          We welcome your questions and course inquiries.
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<style>
+/* FAQ SECTION */
+.kta-faq {
+  padding: 70px 20px;
+  background: #f8fafc;
+  font-family: inherit;
+}
+
+.kta-faq-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.kta-faq-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.kta-faq-label {
+  display: inline-block;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.kta-faq-heading h2 {
+  font-size: 32px;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.kta-faq-heading p {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.kta-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.kta-faq-item {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.kta-faq-item:hover {
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+}
+
+.kta-faq-item summary {
+  padding: 20px 22px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 16px;
+  line-height: 1.6;
+  list-style: none;
+  position: relative;
+  padding-right: 55px;
+}
+
+.kta-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.kta-faq-item summary::after {
+  content: '+';
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #2563eb;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.kta-faq-item[open] summary::after {
+  content: '−';
+}
+
+.kta-faq-item[open] summary {
+  color: #2563eb;
+}
+
+.kta-faq-answer {
+  padding: 0 22px 22px;
+  color: #475569;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .kta-faq {
+    padding: 50px 16px;
+  }
+
+  .kta-faq-heading h2 {
+    font-size: 26px;
+  }
+
+  .kta-faq-item summary {
+    font-size: 15px;
+    padding: 18px 45px 18px 18px;
+  }
+
+  .kta-faq-item summary::after {
+    right: 16px;
+  }
+
+  .kta-faq-answer {
+    padding: 0 18px 18px;
+    font-size: 14px;
+  }
+}
+ </style>
+ 
 </body>
 </html>
