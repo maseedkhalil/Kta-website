@@ -100,22 +100,7 @@ footer a{color:white}
 </div>
 </section>
  </style>
-<section class="contact" id="contact">
-<div class="container"><h2>Ready to Start Learning?</h2><p>Contact the academy to ask about courses, learning options and enrolment.</p>
-<a class="btn btn-green" href="https://wa.me/923337323551" target="_blank" rel="noopener">Contact us on WhatsApp</a>
-</div>
-</section>
-</main>
-<footer><div class="container">© <span id="year"></span> Khalil Tuition Academy. Learn Skills. Build Your Future.</div></footer>
-<script>
-const menuBtn=document.getElementById('menuBtn');
-const navMenu=document.getElementById('navMenu');
-menuBtn.addEventListener('click',()=>{const open=navMenu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open)});
-navMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navMenu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
- 
-<!-- FAQ SECTION: KHALIL TUITION ACADEMY -->
+ <!-- FAQ SECTION: KHALIL TUITION ACADEMY -->
 <section id="faq" class="kta-faq">
   <div class="kta-faq-container">
 
@@ -259,6 +244,22 @@ document.getElementById('year').textContent=new Date().getFullYear();
   line-height: 1.7;
   font-size: 16px;
 }
+
+<section class="contact" id="contact">
+<div class="container"><h2>Ready to Start Learning?</h2><p>Contact the academy to ask about courses, learning options and enrolment.</p>
+<a class="btn btn-green" href="https://wa.me/923337323551" target="_blank" rel="noopener">Contact us on WhatsApp</a>
+</div>
+</section>
+</main>
+<footer><div class="container">© <span id="year"></span> Khalil Tuition Academy. Learn Skills. Build Your Future.</div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const navMenu=document.getElementById('navMenu');
+menuBtn.addEventListener('click',()=>{const open=navMenu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open)});
+navMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navMenu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+ 
 
 
  
