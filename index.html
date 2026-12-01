@@ -1,264 +1,711 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Khalil Tuition Academy offers typing, school tuition, English, Excel, AI, programming and graphics design learning.">
+<meta name="description" content="Khalil Tuition Academy offers school tuition, English, Excel, AI, programming, computer skills, typing and graphics designing.">
 <title>Khalil Tuition Academy | Learn Skills. Build Your Future.</title>
+
 <style>
-:root{--navy:#102a43;--blue:#2563eb;--sky:#eff6ff;--ink:#1f2937;--muted:#64748b;--white:#fff;--border:#e2e8f0;--green:#15803d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#f8fafc}
-a{color:inherit}img{max-width:100%;display:block}
+:root{
+--navy:#102a43;
+--blue:#2563eb;
+--sky:#eff6ff;
+--ink:#1f2937;
+--muted:#64748b;
+--white:#fff;
+--border:#e2e8f0;
+--green:#15803d
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+color:var(--ink);
+line-height:1.6;
+background:#f8fafc
+}
+a{color:inherit}
+img{max-width:100%;display:block}
 .container{width:min(1120px,92%);margin:auto}
-header{background:white;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:14px 0}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:800}
-.brand-mark{width:44px;height:44px;border-radius:12px;background:var(--blue);color:white;display:grid;place-items:center;font-size:1.15rem}
-.brand small{display:block;font-size:.72rem;color:var(--muted);font-weight:500}
-nav{display:flex;align-items:center;gap:1.15rem}nav a{text-decoration:none;font-size:.94rem;font-weight:600}
-nav a:hover{color:var(--blue)}.menu-btn{display:none;border:1px solid var(--border);background:white;border-radius:9px;padding:8px 12px;font-size:1rem}
-.hero{background:linear-gradient(135deg,#102a43,#1d4ed8);color:white;padding:70px 0 64px}
-.hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.12;margin:0 0 18px;letter-spacing:-.03em}
-.hero p{font-size:1.08rem;color:#e0ecff;max-width:620px;margin:0 0 24px}
-.hero-image{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px;box-shadow:0 20px 50px #0003}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700;transition:.2s}
-.btn-primary{background:white;color:var(--navy)}.btn-primary:hover{transform:translateY(-2px)}
-.btn-blue{background:var(--blue);color:white}.btn-blue:hover{background:#1d4ed8}
+
+header{
+background:white;
+border-bottom:1px solid var(--border);
+position:sticky;
+top:0;
+z-index:10
+}
+
+.nav{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:1rem;
+padding:14px 0
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:10px;
+text-decoration:none;
+color:var(--navy);
+font-weight:800
+}
+
+.brand-mark{
+width:44px;
+height:44px;
+border-radius:12px;
+background:var(--blue);
+color:white;
+display:grid;
+place-items:center;
+font-size:1.15rem
+}
+
+.brand small{
+display:block;
+font-size:.72rem;
+color:var(--muted);
+font-weight:500
+}
+
+nav{
+display:flex;
+align-items:center;
+gap:1.15rem
+}
+
+nav a{
+text-decoration:none;
+font-size:.94rem;
+font-weight:600
+}
+
+nav a:hover{color:var(--blue)}
+
+.menu-btn{
+display:none;
+border:1px solid var(--border);
+background:white;
+border-radius:9px;
+padding:8px 12px;
+font-size:1rem
+}
+
+.hero{
+background:linear-gradient(135deg,#102a43,#1d4ed8);
+color:white;
+padding:70px 0 64px
+}
+
+.hero-inner{
+display:grid;
+grid-template-columns:1.2fr .8fr;
+gap:40px;
+align-items:center
+}
+
+.hero h1{
+font-size:clamp(2.1rem,5vw,3.5rem);
+line-height:1.12;
+margin:0 0 18px;
+letter-spacing:-.03em
+}
+
+.hero p{
+font-size:1.08rem;
+color:#e0ecff;
+max-width:620px;
+margin:0 0 24px
+}
+
+.hero-image{
+width:100%;
+aspect-ratio:4/3;
+object-fit:cover;
+border-radius:22px;
+box-shadow:0 20px 50px #0003
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:12px 20px;
+border-radius:10px;
+text-decoration:none;
+font-weight:700;
+transition:.2s
+}
+
+.btn-primary{background:white;color:var(--navy)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-blue{background:var(--blue);color:white}
+.btn-blue:hover{background:#1d4ed8}
 .btn-green{background:var(--green);color:white}
-section{padding:60px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 32px}
-.section-head h2{font-size:clamp(1.7rem,3vw,2.35rem);color:var(--navy);margin:0 0 10px}
+
+section{padding:60px 0}
+
+.section-head{
+text-align:center;
+max-width:720px;
+margin:0 auto 32px
+}
+
+.section-head h2{
+font-size:clamp(1.7rem,3vw,2.35rem);
+color:var(--navy);
+margin:0 0 10px
+}
+
 .section-head p{color:var(--muted);margin:0}
-.course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.course-card{background:white;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 6px 18px #0f172a0a;transition:transform .2s,box-shadow .2s}
-.course-card:hover{transform:translateY(-5px);box-shadow:0 12px 28px #0f172a14}
-.course-card img{width:100%;height:205px;object-fit:cover}
-.course-content{padding:20px}.course-content h3{margin:0 0 8px;color:var(--navy);font-size:1.18rem}
-.course-content p{color:var(--muted);font-size:.95rem;margin:0 0 16px}
-.course-content a{font-weight:700;color:var(--blue);text-decoration:none}
+
+.course-grid{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:22px
+}
+
+.course-card{
+background:white;
+border:1px solid var(--border);
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 6px 18px #0f172a0a;
+transition:transform .2s,box-shadow .2s
+}
+
+.course-card:hover{
+transform:translateY(-5px);
+box-shadow:0 12px 28px #0f172a14
+}
+
+.course-card img{
+width:100%;
+height:205px;
+object-fit:cover
+}
+
+.course-content{padding:20px}
+
+.course-content h3{
+margin:0 0 8px;
+color:var(--navy);
+font-size:1.18rem
+}
+
+.course-content p{
+color:var(--muted);
+font-size:.95rem;
+margin:0 0 16px
+}
+
+.course-content a{
+font-weight:700;
+color:var(--blue);
+text-decoration:none
+}
+
 .course-content a:hover{text-decoration:underline}
-.about{background:var(--sky)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-.about-img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
-.about h2{color:var(--navy);font-size:2rem;margin:0 0 14px}.about p{color:var(--muted)}
-.feature-list{padding-left:1.2rem}.feature-list li{margin:9px 0}
-.contact{background:var(--navy);color:white;text-align:center}.contact h2{font-size:2rem;margin:0 0 12px}.contact p{color:#dbeafe;max-width:650px;margin:0 auto 24px}
-footer{background:#0b1f33;color:#cbd5e1;padding:24px 0;text-align:center;font-size:.9rem}
+
+.about{background:var(--sky)}
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:36px;
+align-items:center
+}
+
+.about-img{
+border-radius:18px;
+width:100%;
+aspect-ratio:4/3;
+object-fit:cover
+}
+
+.about h2{
+color:var(--navy);
+font-size:2rem;
+margin:0 0 14px
+}
+
+.about p{color:var(--muted)}
+
+.feature-list{padding-left:1.2rem}
+.feature-list li{margin:9px 0}
+
+/* FAQ SECTION */
+
+.kta-faq{
+padding:70px 20px;
+background:#f8fafc
+}
+
+.kta-faq-container{
+max-width:850px;
+margin:0 auto
+}
+
+.kta-faq-heading{
+text-align:center;
+margin-bottom:35px
+}
+
+.kta-faq-label{
+display:inline-block;
+color:var(--blue);
+font-size:13px;
+font-weight:700;
+letter-spacing:2px;
+margin-bottom:10px
+}
+
+.kta-faq-heading h2{
+font-size:32px;
+margin:0 0 12px;
+color:var(--navy)
+}
+
+.kta-faq-heading p{
+color:var(--muted);
+line-height:1.7;
+font-size:16px
+}
+
+.kta-faq-item{
+background:white;
+border:1px solid var(--border);
+border-radius:12px;
+margin-bottom:14px;
+overflow:hidden;
+box-shadow:0 4px 12px #0f172a08
+}
+
+.kta-faq-item summary{
+padding:18px 20px;
+font-weight:700;
+color:var(--navy);
+cursor:pointer;
+list-style:none;
+position:relative;
+padding-right:50px
+}
+
+.kta-faq-item summary::-webkit-details-marker{
+display:none
+}
+
+.kta-faq-item summary::after{
+content:"+";
+position:absolute;
+right:20px;
+top:50%;
+transform:translateY(-50%);
+font-size:24px;
+color:var(--blue);
+font-weight:600
+}
+
+.kta-faq-item[open] summary::after{
+content:"−"
+}
+
+.kta-faq-item summary:hover{
+color:var(--blue)
+}
+
+.kta-faq-answer{
+padding:0 20px 20px;
+color:var(--muted);
+font-size:.96rem;
+line-height:1.8
+}
+
+/* CONTACT SECTION */
+
+.contact{
+background:var(--navy);
+color:white;
+text-align:center
+}
+
+.contact h2{
+font-size:2rem;
+margin:0 0 12px
+}
+
+.contact p{
+color:#dbeafe;
+max-width:650px;
+margin:0 auto 24px
+}
+
+footer{
+background:#0b1f33;
+color:#cbd5e1;
+padding:24px 0;
+text-align:center;
+font-size:.9rem
+}
+
 footer a{color:white}
-@media(max-width:900px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-inner{grid-template-columns:1fr 1fr;gap:25px}}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:900px){
+.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero-inner{grid-template-columns:1fr 1fr;gap:25px}
+}
+
 @media(max-width:680px){
- .nav{flex-wrap:wrap}.menu-btn{display:block}
- nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:5px 0 10px}
- nav.open{display:flex}nav a{padding:12px 8px;border-top:1px solid var(--border)}
- .hero{padding:45px 0}.hero-inner,.about-grid{grid-template-columns:1fr}
- .hero h1{font-size:2.3rem}.hero-image{aspect-ratio:16/10}
- section{padding:45px 0}.course-grid{grid-template-columns:1fr;gap:18px}
- .course-card img{height:210px}.section-head{margin-bottom:25px}
- .btn{width:100%;max-width:340px}
+
+.nav{flex-wrap:wrap}
+.menu-btn{display:block}
+
+nav{
+display:none;
+width:100%;
+flex-direction:column;
+align-items:stretch;
+gap:0;
+padding:5px 0 10px
+}
+
+nav.open{display:flex}
+
+nav a{
+padding:12px 8px;
+border-top:1px solid var(--border)
+}
+
+.hero{padding:45px 0}
+
+.hero-inner,.about-grid{grid-template-columns:1fr}
+
+.hero h1{font-size:2.3rem}
+
+.hero-image{aspect-ratio:16/10}
+
+section{padding:45px 0}
+
+.course-grid{
+grid-template-columns:1fr;
+gap:18px
+}
+
+.course-card img{height:210px}
+
+.section-head{margin-bottom:25px}
+
+.btn{
+width:100%;
+max-width:340px
+}
+
+.kta-faq{padding:45px 15px}
+
+.kta-faq-heading h2{font-size:27px}
+
+.kta-faq-item summary{
+padding:16px 18px;
+padding-right:45px
+}
+
+.kta-faq-answer{padding:0 18px 18px}
+
 }
 </style>
 </head>
+
 <body>
+
+<!-- HEADER AND NAVIGATION -->
+
 <header>
 <div class="container nav">
-<a class="brand" href="#home"><span class="brand-mark">KTA</span><span>Khalil Tuition Academy<small>Learn Skills. Build Your Future.</small></span></a>
+
+<a class="brand" href="#home">
+<span class="brand-mark">KTA</span>
+<span>Khalil Tuition Academy
+<small>Learn Skills. Build Your Future.</small>
+</span>
+</a>
+
 <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰ Menu</button>
+
 <nav id="navMenu" aria-label="Main navigation">
-<a href="#home">Home</a><a href="#courses">Courses</a><a href="#about">About</a><a href="#contact">Contact</a>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#about">About</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
 </nav>
+
 </div>
 </header>
+
 <main>
+
+<!-- HOME / HERO SECTION -->
+
 <section class="hero" id="home">
 <div class="container hero-inner">
+
 <div>
 <h1>Learn Skills.<br>Build Your Future.</h1>
 <p>Welcome to Khalil Tuition Academy. Develop practical skills in education, computers, languages and modern technology with learning designed for real life.</p>
 <a class="btn btn-primary" href="#courses">Explore Our Courses</a>
 </div>
+
 <img class="hero-image" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85" alt="Learner working at a computer">
+
 </div>
 </section>
+
+<!-- COURSES SECTION -->
+
 <section id="courses">
 <div class="container">
-<div class="section-head"><h2>Explore Our Courses</h2><p>Practical learning opportunities for students, beginners and skill-seekers.</p></div>
+
+<div class="section-head">
+<h2>Explore Our Courses</h2>
+<p>Practical learning opportunities for students, beginners and skill-seekers.</p>
+</div>
+
 <div class="course-grid">
-<article class="course-card"><img loading="lazy" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=80" alt="Books and study materials"><div class="course-content"><h3>School Tuition</h3><p>Support for school subjects, homework, concepts and exam preparation.</p><a href="#contact">Course details & enrolment →</a></div></article>
-<article class="course-card"><img loading="lazy" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Computer training"><div class="course-content"><h3>Computer & Typing</h3><p>Computer basics, keyboard skills, typing speed, accuracy and everyday digital skills.</p><a href="#contact">Course details & enrolment →</a></div></article>
-<article class="course-card"><img loading="lazy" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="Laptop with office software"><div class="course-content"><h3>Microsoft Excel</h3><p>Excel fundamentals, formulas, functions, tables, reporting and data analysis.</p><a href="#contact">Course details & enrolment →</a></div></article>
-<article class="course-card"><img loading="lazy" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80" alt="Writing and English study"><div class="course-content"><h3>English Language & Grammar</h3><p>Grammar, tenses, vocabulary, writing, narration and communication practice.</p><a href="#contact">Course details & enrolment →</a></div></article>
-<article class="course-card"><img loading="lazy" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="Artificial intelligence concept"><div class="course-content"><h3>AI & Automation</h3><p>Explore AI tools, effective prompting, productivity and practical workflow automation.</p><a href="#contact">Course details & enrolment →</a></div></article>
-<article class="course-card"><img loading="lazy" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" alt="Code on a computer"><div class="course-content"><h3>Programming</h3><p>Programming logic, coding foundations and beginner-friendly programming practice.</p><a href="#contact">Course details & enrolment →</a></div></article>
-<article class="course-card"><img loading="lazy" src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=900&q=80" alt="Art and graphic design"><div class="course-content"><h3>Graphics Designing</h3><p>Visual creativity, design fundamentals and digital graphics for practical projects.</p><a href="#contact">Course details & enrolment →</a></div></article>
-<article class="course-card"><img loading="lazy" src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Digital learning and computer work"><div class="course-content"><h3>IT & Digital Skills</h3><p>Build confidence with essential digital tools, online services and technology.</p><a href="#contact">Course details & enrolment →</a></div></article>
+
+<article class="course-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=80" alt="Books and study materials">
+<div class="course-content">
+<h3>School Tuition</h3>
+<p>Support for school subjects, homework, concepts and exam preparation.</p>
+<a href="#contact">Course details & enrolment →</a>
+</div>
+</article>
+
+<article class="course-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Computer training">
+<div class="course-content">
+<h3>Computer & Typing</h3>
+<p>Computer basics, keyboard skills, typing speed, accuracy and everyday digital skills.</p>
+<a href="#contact">Course details & enrolment →</a>
+</div>
+</article>
+
+<article class="course-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="Laptop with office software">
+<div class="course-content">
+<h3>Microsoft Excel</h3>
+<p>Excel fundamentals, formulas, functions, tables, reporting and data analysis.</p>
+<a href="#contact">Course details & enrolment →</a>
+</div>
+</article>
+
+<article class="course-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80" alt="Writing and English study">
+<div class="course-content">
+<h3>English Language & Grammar</h3>
+<p>Grammar, tenses, vocabulary, writing, narration and communication practice.</p>
+<a href="#contact">Course details & enrolment →</a>
+</div>
+</article>
+
+<article class="course-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="Artificial intelligence concept">
+<div class="course-content">
+<h3>AI & Automation</h3>
+<p>Explore AI tools, effective prompting, productivity and practical workflow automation.</p>
+<a href="#contact">Course details & enrolment →</a>
+</div>
+</article>
+
+<article class="course-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" alt="Code on a computer">
+<div class="course-content">
+<h3>Programming</h3>
+<p>Programming logic, coding foundations and beginner-friendly programming practice.</p>
+<a href="#contact">Course details & enrolment →</a>
+</div>
+</article>
+
+<article class="course-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=900&q=80" alt="Art and graphic design">
+<div class="course-content">
+<h3>Graphics Designing</h3>
+<p>Visual creativity, design fundamentals and digital graphics for practical projects.</p>
+<a href="#contact">Course details & enrolment →</a>
+</div>
+</article>
+
+<article class="course-card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Digital learning and computer work">
+<div class="course-content">
+<h3>IT & Digital Skills</h3>
+<p>Build confidence with essential digital tools, online services and technology.</p>
+<a href="#contact">Course details & enrolment →</a>
+</div>
+</article>
+
 </div>
 </div>
 </section>
+
+<!-- ABOUT SECTION -->
+
 <section class="about" id="about">
 <div class="container about-grid">
+
 <img class="about-img" loading="lazy" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=80" alt="Learning environment">
-<div><h2>About KTA</h2><p>Khalil Tuition Academy is focused on helping learners build confidence through accessible education and practical skills.</p><ul class="feature-list"><li>Clear, beginner-friendly learning</li><li>Academic support and skill development</li><li>Computer, language and technology courses</li><li>Practical exercises and guided learning</li></ul></div>
+
+<div>
+<h2>About KTA</h2>
+<p>Khalil Tuition Academy is focused on helping learners build confidence through accessible education and practical skills.</p>
+
+<ul class="feature-list">
+<li>Clear, beginner-friendly learning</li>
+<li>Academic support and skill development</li>
+<li>Computer, language and technology courses</li>
+<li>Practical exercises and guided learning</li>
+</ul>
+
+</div>
 </div>
 </section>
- </style>
- <!-- FAQ SECTION: KHALIL TUITION ACADEMY -->
+
+<!-- FAQ SECTION -->
+
 <section id="faq" class="kta-faq">
-  <div class="kta-faq-container">
+<div class="kta-faq-container">
 
-    <div class="kta-faq-heading">
-      <span class="kta-faq-label">HELP & SUPPORT</span>
-      <h2>Frequently Asked Questions</h2>
-      <p>Have questions about our courses, learning process, or enrollment? Find your answers below.</p>
-    </div>
+<div class="kta-faq-heading">
+<span class="kta-faq-label">HELP & SUPPORT</span>
+<h2>Frequently Asked Questions</h2>
+<p>Have questions about our courses, learning process, or enrollment? Find your answers below.</p>
+</div>
 
-    <div class="kta-faq-list">
+<div class="kta-faq-list">
 
-      <details class="kta-faq-item">
-        <summary>What courses do you offer?</summary>
-        <div class="kta-faq-answer">
-          We offer academic tuition, English language and grammar,
-          Mathematics, typing procedures, Microsoft Excel, Excel automation,
-          computer skills, Artificial Intelligence (AI), programming, calligraphy
-          and graphics designing.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>What courses do you offer?</summary>
+<div class="kta-faq-answer">
+We offer academic tuition, English language and grammar, Mathematics, typing procedures, Microsoft Excel, Excel automation, computer skills, Artificial Intelligence (AI), programming, calligraphy and graphics designing.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>Are your courses suitable for beginners?</summary>
-        <div class="kta-faq-answer">
-          Yes. Our courses are designed to accommodate beginners.
-          We explain concepts step by step and focus on practical
-          learning to help students build confidence and skills.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>Are your courses suitable for beginners?</summary>
+<div class="kta-faq-answer">
+Yes. Our courses are designed to accommodate beginners. We explain concepts step by step and focus on practical learning to help students build confidence and skills.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>Do you offer online classes?</summary>
-        <div class="kta-faq-answer">
-          Yes. For further information, please contact Khalil Tuition Academy to inquire about
-          available class formats, online learning options, and
-          current class schedules.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>Do you offer online classes?</summary>
+<div class="kta-faq-answer">
+Yes. For further information, please contact Khalil Tuition Academy to inquire about available class formats, online learning options, and current class schedules.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>How can I enroll in a course?</summary>
-        <div class="kta-faq-answer">
-          You can find it on this website,moreover,you can contact us directly through WhatsApp or our
-          contact information available on this website.
-          We will guide you regarding course selection and enrollment.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>How can I enroll in a course?</summary>
+<div class="kta-faq-answer">
+You can explore our courses on this website and contact us directly through WhatsApp or our contact information available on this website. We will guide you regarding course selection and enrollment.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>Do I need prior computer knowledge to learn Excel or AI?</summary>
-        <div class="kta-faq-answer">
-          No. You can start from the basics. Our learning approach
-          helps you understand fundamental concepts before moving
-          towards advanced skills and practical applications.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>Do I need prior computer knowledge to learn Excel or AI?</summary>
+<div class="kta-faq-answer">
+No. You can start from the basics. Our learning approach helps you understand fundamental concepts before moving towards advanced skills and practical applications.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>Do you teach practical skills or just theory?</summary>
-        <div class="kta-faq-answer">
-          We emphasize practical learning, exercises, real-world
-          examples, and hands-on activities wherever applicable
-          so students can apply what they learn.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>Do you teach practical skills or just theory?</summary>
+<div class="kta-faq-answer">
+We emphasize practical learning, exercises, real-world examples, and hands-on activities wherever applicable so students can apply what they learn.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>Which subjects are available for academic tuition?</summary>
-        <div class="kta-faq-answer">
-          Subjects mentioned on the website are available for academic tuition. Please contact us to discuss more about available academic subjects,
-          educational levels, and tuition arrangements.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>Which subjects are available for academic tuition?</summary>
+<div class="kta-faq-answer">
+Subjects mentioned on the website are available for academic tuition. Please contact us to discuss available academic subjects, educational levels, and tuition arrangements.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>How can I get information about course fees?</summary>
-        <div class="kta-faq-answer">
-          Course fees may vary depending on the course and learning
-          arrangements. Contact us directly on whatsapp for the latest fee
-          information.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>How can I get information about course fees?</summary>
+<div class="kta-faq-answer">
+Course fees may vary depending on the course and learning arrangements. Contact us directly on WhatsApp for the latest fee information.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>Can I learn AI and programming without being an expert?</summary>
-        <div class="kta-faq-answer">
-          Absolutely. You can begin with basic concepts and gradually
-          learn programming, AI tools, automation, and other digital
-          skills according to your learning pace.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>Can I learn AI and programming without being an expert?</summary>
+<div class="kta-faq-answer">
+Absolutely. You can begin with basic concepts and gradually learn programming, AI tools, automation, and other digital skills according to your learning pace.
+</div>
+</details>
 
-      <details class="kta-faq-item">
-        <summary>How can I contact Khalil Tuition Academy?</summary>
-        <div class="kta-faq-answer">
-          You can reach us through the contact details and WhatsApp
-          option provided on our website.
-          We welcome your questions and course inquiries.
-        </div>
-      </details>
+<details class="kta-faq-item">
+<summary>How can I contact Khalil Tuition Academy?</summary>
+<div class="kta-faq-answer">
+You can reach us through the contact section and WhatsApp option provided below on this website. We welcome your questions and course inquiries.
+</div>
+</details>
 
-    </div>
-  </div>
+</div>
+</div>
 </section>
 
-<style>
-/* FAQ SECTION */
-.kta-faq {
-  padding: 70px 20px;
-  background: #f8fafc;
-  font-family: inherit;
-}
-
-.kta-faq-container {
-  max-width: 850px;
-  margin: 0 auto;
-}
-
-.kta-faq-heading {
-  text-align: center;
-  margin-bottom: 35px;
-}
-
-.kta-faq-label {
-  display: inline-block;
-  color: #2563eb;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
-}
-
-.kta-faq-heading h2 {
-  font-size: 32px;
-  margin: 0 0 12px;
-  color: #0f172a;
-}
-
-.kta-faq-heading p {
-  color: #64748b;
-  line-height: 1.7;
-  font-size: 16px;
-}
+<!-- CONTACT SECTION -->
 
 <section class="contact" id="contact">
-<div class="container"><h2>Ready to Start Learning?</h2><p>Contact the academy to ask about courses, learning options and enrolment.</p>
+<div class="container">
+<h2>Ready to Start Learning?</h2>
+<p>Contact the academy to ask about courses, learning options and enrolment.</p>
 <a class="btn btn-green" href="https://wa.me/923337323551" target="_blank" rel="noopener">Contact us on WhatsApp</a>
 </div>
 </section>
+
 </main>
-<footer><div class="container">© <span id="year"></span> Khalil Tuition Academy. Learn Skills. Build Your Future.</div></footer>
+
+<!-- FOOTER SECTION -->
+
+<footer>
+<div class="container">
+© <span id="year"></span> Khalil Tuition Academy. Learn Skills. Build Your Future.
+</div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
 <script>
 const menuBtn=document.getElementById('menuBtn');
 const navMenu=document.getElementById('navMenu');
-menuBtn.addEventListener('click',()=>{const open=navMenu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open)});
-navMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navMenu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
+
+menuBtn.addEventListener('click',()=>{
+const open=navMenu.classList.toggle('open');
+menuBtn.setAttribute('aria-expanded',open);
+});
+
+navMenu.querySelectorAll('a').forEach(a=>{
+a.addEventListener('click',()=>{
+navMenu.classList.remove('open');
+menuBtn.setAttribute('aria-expanded','false');
+});
+});
+
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
-</style> 
+
 </body>
 </html>
